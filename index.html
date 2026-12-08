@@ -155,6 +155,12 @@ const CATS = [
   {id:'b12', name:'비타민B12', info:['정상적인 엽산 대사에 필요'], kv:['종합비타민·비타민B군과 함량을 더해 보세요']},
   {id:'vita', name:'비타민A', info:['어두운 곳에서 시각 적응을 위해 필요','피부와 점막을 형성하고 기능을 유지하는데 필요','상피세포의 성장과 발달에 필요'], kv:['1일 상한섭취량 3,000㎍ RAE','임신 중에는 과량 섭취 주의','종합비타민과 함량을 더해 보세요'], ul:3000},
   {id:'redginseng', name:'홍삼', info:['면역력 증진에 도움을 줄 수 있음','피로개선에 도움을 줄 수 있음'], kv:['추출물과 뿌리 분말은 함량 기준이 달라요','복용 중인 약이 있으면 전문가와 상담하세요']},
+  {id:'hyaluronic', name:'히알루론산', info:['피부보습에 도움을 줄 수 있음'], kv:['고시 기준 하루 120~240mg','제품마다 함량(mg)이 달라요']},
+  {id:'chlorella', name:'클로렐라', info:['피부건강에 도움을 줄 수 있음','항산화에 도움을 줄 수 있음','면역력 증진에 도움을 줄 수 있음','혈중 콜레스테롤 개선에 도움을 줄 수 있음'], kv:['제품마다 하루 섭취량(1g·3g)이 달라요','고시 기준은 총엽록소 함량인데, 라벨엔 클로렐라 양만 있어요','복용 중인 약이 있으면 전문가와 상담하세요']},
+  {id:'greentea', name:'녹차추출물', info:['항산화에 도움을 줄 수 있음','체지방 감소에 도움을 줄 수 있음','혈중 콜레스테롤 개선에 도움을 줄 수 있음'], kv:['추출물 양이 아니라 카테킨 양으로 비교하세요(고시 하루 0.3~1g)','식사 후 섭취하세요','간 질환이 있거나 약을 먹고 있다면 전문가와 상담하세요','어린이·임산부·수유부는 섭취를 피하세요']},
+  {id:'ginkgo', name:'은행잎추출물', info:['기억력 개선에 도움을 줄 수 있음','혈행 개선에 도움을 줄 수 있음'], kv:['수술 전후나 항응고제 복용 시 전문가와 상담하세요','플라보놀 배당체 24% 표준화 여부를 확인하세요']},
+  {id:'lecithin', name:'레시틴', info:['혈중 콜레스테롤 개선에 도움을 줄 수 있음'], kv:['대두·해바라기 등 원료를 확인하세요','복용 중인 약이 있으면 전문가와 상담하세요']},
+  {id:'vitb6', name:'비타민B6', info:['단백질 및 아미노산 이용에 필요','혈액의 호모시스테인 수준을 정상으로 유지하는데 필요'], kv:['1일 상한섭취량 100mg','종합비타민·비타민B군과 함량을 더해 보세요','손발 저림 등 이상이 생기면 섭취를 중단하고 전문가와 상담하세요'], ul:100, unit:'mg'},
 ];
 
 const IMG = 'https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/';
@@ -249,6 +255,24 @@ const P = [
   {c:'redginseng', brand:"정관장", name:"홍삼 추출물 에브리타임 10포", price:48120, count:10, dose:1, rating:4.6, reviews:1155, u:'포', pd:'2026년 12월 1일', url:'https://kr.iherb.com/pr/jungkwanjang-korean-red-ginseng-extract-everytime-10-sticks-0-34-fl-oz-10-ml-each/143947', img:'krg/krg01429/g/31.jpg'},
   {c:'redginseng', brand:"정관장", name:"홍삼 추출물 에브리타임 30포", price:132373, count:30, dose:1, rating:4.6, reviews:1155, u:'포', pd:'2026년 12월 1일', url:'https://kr.iherb.com/pr/jungkwanjang-korean-red-ginseng-extract-everytime-30-sticks-0-34-fl-oz-10-ml-each/148986', img:'krg/krg01471/g/34.jpg'},
   {c:'redginseng', brand:"Swanson Vitamins", name:"한국산 홍삼 뿌리 400mg 90캡슐", price:13439, count:90, dose:2, rating:4.6, reviews:2954, pd:'2026년 12월 1일', url:'https://kr.iherb.com/pr/swanson-vitamins-full-spectrum-korean-red-ginseng-root-400-mg-90-capsules/117596', img:'swv/swv11136/g/24.jpg'},
+  {c:'hyaluronic', brand:"Vitamatic", name:"히알루론산 200mg 120캡슐", price:18946, count:120, dose:1, rating:4.7, reviews:2846, amt:200, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/vitamatic-hyaluronic-acid-high-potency-120-vegetable-capsules/126557', img:'vmc/vmc80047/v/54.jpg'},
+  {c:'hyaluronic', brand:"Force Factor", name:"히알루론산 200mg 60캡슐", price:11791, count:60, dose:1, rating:4.7, reviews:2450, amt:200, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/force-factor-hyaluronic-acid-200-mg-60-vegetable-capsules/135741', img:'foa/foa66034/v/29.jpg'},
+  {c:'hyaluronic', brand:"Nutricost", name:"히알루론산 100mg 120캡슐", price:16339, count:120, dose:1, rating:4.7, reviews:1538, amt:100, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/nutricost-hyaluronic-acid-100-mg-120-capsules/128923', img:'ncs/ncs67072/v/24.jpg'},
+  {c:'chlorella', brand:"NOW Foods", name:"클로렐라 1g 120정", price:23383, count:120, dose:3, rating:4.7, reviews:12038, amt:3000, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/now-foods-chlorella-120-tablets-1-g-per-tablet/512', img:'now/now02632/v/57.jpg'},
+  {c:'chlorella', brand:"NOW Foods", name:"유기농 클로렐라 500mg 200정", price:18702, count:200, dose:6, rating:4.7, reviews:7733, amt:3000, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/now-foods-certified-organic-chlorella-500-mg-200-tablets/21320', img:'now/now02631/v/77.jpg'},
+  {c:'chlorella', brand:"Earth Circle Organics", name:"유기농 클로렐라 정제 400정", price:14712, count:400, dose:4, rating:4.8, reviews:876, amt:1000, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/earth-circle-organics-100-organic-chlorella-tablets-400-tablets/76470', img:'eor/eor01316/v/11.jpg'},
+  {c:'greentea', brand:"NOW Foods", name:"EGCG 녹차추출물 400mg 90캡슐", price:14801, count:90, dose:1, rating:4.7, reviews:22509, amt:320, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/now-foods-egcg-green-tea-extract-400-mg-90-veg-capsules/1105', img:'now/now04704/v/44.jpg'},
+  {c:'greentea', brand:"NOW Foods", name:"EGCG 녹차추출물 400mg 180캡슐", price:26503, count:180, dose:1, rating:4.7, reviews:22510, amt:320, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/now-foods-egcg-green-tea-extract-400-mg-180-veg-capsules/11598', img:'now/now04757/v/47.jpg'},
+  {c:'greentea', brand:"NOW Foods", name:"녹차추출물 400mg 100캡슐", price:10120, count:100, dose:1, rating:4.7, reviews:5662, amt:160, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/now-foods-green-tea-extract-400-mg-100-veg-capsules/629', img:'now/now04705/v/32.jpg'},
+  {c:'ginkgo', brand:"Doctor's Best", name:"은행잎추출물 120mg 120캡슐", price:15246, count:120, dose:1, rating:4.7, reviews:71160, amt:120, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/doctor-s-best-ginkgo-120-mg-120-veggie-caps/26', img:'drb/drb00091/v/163.jpg'},
+  {c:'ginkgo', brand:"Doctor's Best", name:"은행잎추출물 120mg 360캡슐", price:36378, count:360, dose:1, rating:4.7, reviews:71157, amt:120, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/doctor-s-best-ginkgo-120-mg-360-veggie-caps/46874', img:'drb/drb00273/v/85.jpg'},
+  {c:'ginkgo', brand:"Nutricost", name:"은행잎추출물 120mg 240캡슐", price:17501, count:240, dose:1, rating:4.8, reviews:2503, amt:120, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/nutricost-ginkgo-biloba-120-mg-240-capsules/140767', img:'ncs/ncs67923/v/25.jpg'},
+  {c:'lecithin', brand:"NaturesPlus", name:"레시틴 1,200mg 90소프트젤", price:12909, count:90, dose:1, rating:4.8, reviews:6407, amt:1200, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/naturesplus-lecithin-1-200-mg-90-softgels/7614', img:'nap/nap04160/v/70.jpg'},
+  {c:'lecithin', brand:"Source Naturals", name:"레시틴 1,200mg 200소프트젤", price:30880, count:200, dose:1, rating:4.8, reviews:2425, amt:1200, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/source-naturals-lecithin-200-softgels-1-200-mg-per-softgel/1247', img:'sns/sns00617/v/38.jpg'},
+  {c:'lecithin', brand:"Swanson Vitamins", name:"해바라기 레시틴 1,200mg 90소프트젤", price:18468, count:90, dose:1, rating:4.8, reviews:1149, amt:1200, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/swanson-vitamins-sunflower-lecithin-90-softgels-1-200-mg-per-softgel/116289', img:'swv/swv11583/v/30.jpg'},
+  {c:'vitb6', brand:"NOW Foods", name:"비타민B6 100mg 100캡슐", price:7000, count:100, dose:1, rating:4.8, reviews:7857, amt:100, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/now-foods-b-6-100-mg-100-veg-capsules/117134', img:'now/now00456/v/43.jpg'},
+  {c:'vitb6', brand:"NOW Foods", name:"비타민B6 100mg 250캡슐", price:15583, count:250, dose:1, rating:4.8, reviews:7856, amt:100, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/now-foods-b-6-100-mg-250-veg-capsules/397', img:'now/now00458/v/54.jpg'},
+  {c:'vitb6', brand:"Life Extension", name:"비타민B6 100mg 90캡슐", price:11229, count:90, dose:1, rating:4.8, reviews:4830, amt:100, pd:'2026년 12월 8일', url:'https://kr.iherb.com/pr/life-extension-vitamin-b6-100-mg-90-vegetarian-capsules/47796', img:'lex/lex15351/v/172.jpg'},
 ];
 P.forEach(p=>{p.days=Math.floor(p.count/p.dose); p.daily=Math.round(p.price/p.days); p.id=p.url.split('/').pop();});
 
