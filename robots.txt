@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cryptojjang.github.io/health-guide-web/sitemap.xml
